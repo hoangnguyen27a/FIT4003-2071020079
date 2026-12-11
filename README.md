@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FIT4003 - Lap trinh co ban
 Sinh vien: Nguyen Huy Hoang - MSSV: 2071020079 - Lop: CNTT 20-02
 
@@ -5,3 +6,7 @@ Sinh vien: Nguyen Huy Hoang - MSSV: 2071020079 - Lop: CNTT 20-02
 - Ma nguon C++ da thuc hanh: tuan01/C1B3.CPP
 - Bai nop (IPO, luu do, bang test) nop tren LMS:
   2071020079_NguyenHuyHoang_T01.docx
+=======
+# FIT4003-2071020079
+Laptrinhcoban20-02
+>>>>>>> 5328a819d6b147a55123f69c6f6a4c95f3190332
